@@ -1,8 +1,8 @@
 {
-  "window_start": "2026-12-11",
-  "window_end": "2027-01-10",
+  "window_start": "2026-12-12",
+  "window_end": "2027-01-11",
   "days": 31,
   "daily_path": "latest/daily.csv",
   "monthly_path": "latest/monthly.csv",
-  "generated_at": "2026-12-11T22:46:53"
+  "generated_at": "2026-12-12T21:25:41"
 }

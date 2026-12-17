@@ -1,22 +1,20 @@
 city,date,day_of_month,port_weather_probability,offshore_sea_probability,uncalibrated_maritime_probability,probability,probability_calibrated,prediction,source,offshore_source,offshore_driver,offshore_wave_height_m,risk_reason
-Aktau,2026-12-15,15,0.0427,0.0541,0.066,0.066,0,0,short_horizon,marine_forecast,offshore wave height,1.38,no major maritime risk driver
-Aktau,2026-12-16,16,0.0747,0.0432,0.0927,0.0927,0,0,short_horizon,marine_forecast,offshore wave height,1.28,no major maritime risk driver
-Aktau,2026-12-17,17,0.0608,0.0412,0.0782,0.0782,0,0,short_horizon,marine_forecast,offshore wave height,1.26,no major maritime risk driver
-Aktau,2026-12-18,18,0.0591,0.0299,0.0717,0.0717,0,0,short_horizon,marine_forecast,wind-wave height,1.08,no major maritime risk driver
-Aktau,2026-12-19,19,0.0622,0.0202,0.0708,0.0708,0,0,short_horizon,marine_forecast,swell height,0.86,no major maritime risk driver
-Aktau,2026-12-20,20,0.0788,0.0402,0.0954,0.0954,0,0,short_horizon,marine_forecast,swell height,1.1,no major maritime risk driver
-Aktau,2026-12-21,21,0.0919,0.1697,0.1613,0.1613,0,1,short_horizon,marine_forecast,swell height,1.7,offshore sea-state adjustment raised the risk
-Aktau,2026-12-22,22,0.0594,0.0315,0.0727,0.0727,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.85,no major maritime risk driver
-Aktau,2026-12-23,23,0.0821,0.0428,0.0998,0.0998,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.0,no major maritime risk driver
-Aktau,2026-12-24,24,0.0676,0.1201,0.118,0.118,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.29,offshore sea-state adjustment raised the risk
-Aktau,2026-12-25,25,0.0655,0.2072,0.1526,0.1526,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.68,offshore sea-state adjustment raised the risk
-Aktau,2026-12-26,26,0.0913,0.1929,0.1702,0.1702,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.55,offshore sea-state adjustment raised the risk
-Aktau,2026-12-27,27,0.0783,0.1356,0.1345,0.1345,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.33,offshore sea-state adjustment raised the risk
-Aktau,2026-12-28,28,0.066,0.1063,0.1106,0.1106,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.16,offshore sea-state adjustment raised the risk
-Aktau,2026-12-29,29,0.0704,0.0836,0.1054,0.1054,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.98,no major maritime risk driver
-Aktau,2026-12-30,30,0.0598,0.0083,0.0633,0.0633,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.53,no major maritime risk driver
-Aktau,2026-12-31,31,0.0535,0.0424,0.0716,0.0716,0,0,climatology,wave_climatology,historical offshore wave exposure,0.88,historical city/date risk pattern
-Aktau,2027-01-01,1,0.0581,0.0644,0.0854,0.0854,0,0,climatology,wave_climatology,historical offshore wave exposure,1.05,historical city/date risk pattern
+Aktau,2026-12-17,17,0.0487,0.3791,0.211,0.211,0,1,short_horizon,marine_forecast,swell height,1.62,swell height (1.62m wave estimate)
+Aktau,2026-12-18,18,0.0696,0.3534,0.2176,0.2176,0,1,short_horizon,marine_forecast,swell height,1.46,swell height (1.46m wave estimate)
+Aktau,2026-12-19,19,0.0497,0.0202,0.0583,0.0583,0,0,short_horizon,marine_forecast,swell height,0.8,no major maritime risk driver
+Aktau,2026-12-20,20,0.058,0.0039,0.0596,0.0596,0,0,short_horizon,marine_forecast,swell height,0.22,no major maritime risk driver
+Aktau,2026-12-21,21,0.0652,0.0111,0.0699,0.0699,0,0,short_horizon,marine_forecast,wind-wave height,0.66,no major maritime risk driver
+Aktau,2026-12-22,22,0.0606,0.1508,0.1243,0.1243,0,1,short_horizon,marine_forecast,wind-wave height,1.7,offshore sea-state adjustment raised the risk
+Aktau,2026-12-23,23,0.0482,0.4325,0.2334,0.2334,0,1,short_horizon,marine_forecast,wind-wave height,2.16,wind-wave height (2.16m wave estimate)
+Aktau,2026-12-24,24,0.0707,0.1201,0.1209,0.1209,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.29,offshore sea-state adjustment raised the risk
+Aktau,2026-12-25,25,0.0536,0.2072,0.1419,0.1419,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.68,offshore sea-state adjustment raised the risk
+Aktau,2026-12-26,26,0.0614,0.1929,0.1428,0.1428,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.55,offshore sea-state adjustment raised the risk
+Aktau,2026-12-27,27,0.0673,0.1356,0.1242,0.1242,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.33,offshore sea-state adjustment raised the risk
+Aktau,2026-12-28,28,0.08,0.1063,0.124,0.124,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.16,offshore sea-state adjustment raised the risk
+Aktau,2026-12-29,29,0.1123,0.0836,0.1457,0.1457,0,1,short_horizon,wave_climatology,historical offshore wave exposure,0.98,model signal from recent weather trends
+Aktau,2026-12-30,30,0.0561,0.0083,0.0596,0.0596,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.53,no major maritime risk driver
+Aktau,2026-12-31,31,0.0614,0.0424,0.0793,0.0793,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.88,no major maritime risk driver
+Aktau,2027-01-01,1,0.0521,0.0644,0.0795,0.0795,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.05,no major maritime risk driver
 Aktau,2027-01-02,2,0.0571,0.0561,0.0809,0.0809,0,0,climatology,wave_climatology,historical offshore wave exposure,1.1,historical city/date risk pattern
 Aktau,2027-01-03,3,0.0621,0.0691,0.0913,0.0913,0,0,climatology,wave_climatology,historical offshore wave exposure,1.21,historical city/date risk pattern
 Aktau,2027-01-04,4,0.0561,0.0377,0.0721,0.0721,0,0,climatology,wave_climatology,historical offshore wave exposure,0.95,historical city/date risk pattern
@@ -30,55 +28,55 @@ Aktau,2027-01-11,11,0.0889,0.047,0.1082,0.1082,0,0,climatology,wave_climatology,
 Aktau,2027-01-12,12,0.0889,0.0957,0.1281,0.1281,0,1,climatology,wave_climatology,historical offshore wave exposure,1.26,historical city/date risk pattern
 Aktau,2027-01-13,13,0.0889,0.1177,0.1371,0.1371,0,1,climatology,wave_climatology,historical offshore wave exposure,1.3,historical city/date risk pattern
 Aktau,2027-01-14,14,0.0944,0.1547,0.1575,0.1575,0,1,climatology,wave_climatology,historical offshore wave exposure,1.38,historical city/date risk pattern
-Anzali,2026-12-15,15,0.0598,0.032,0.0733,0.0733,0,0,short_horizon,marine_forecast,swell height,0.76,no major maritime risk driver
-Anzali,2026-12-16,16,0.074,0.0079,0.0773,0.0773,0,0,short_horizon,marine_forecast,swell height,0.4,no major maritime risk driver
-Anzali,2026-12-17,17,0.2953,0.4745,0.4457,0.4457,0,1,short_horizon,marine_forecast,offshore wave height,2.44,"offshore wave height (2.44m wave estimate), heavy precipitation"
-Anzali,2026-12-18,18,0.1273,0.7238,0.4115,0.4115,0,1,short_horizon,marine_forecast,swell height,2.92,"swell height (2.92m wave estimate), heavy precipitation"
-Anzali,2026-12-19,19,0.0708,0.6208,0.3304,0.3304,0,1,short_horizon,marine_forecast,swell height,1.9,swell height (1.90m wave estimate)
-Anzali,2026-12-20,20,0.1153,0.0202,0.1234,0.1234,0,1,short_horizon,marine_forecast,swell height,0.64,model signal from recent weather trends
-Anzali,2026-12-21,21,0.0724,0.0049,0.0744,0.0744,0,0,short_horizon,marine_forecast,swell height,0.28,no major maritime risk driver
-Anzali,2026-12-22,22,0.0735,0.0,0.0735,0.0735,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-23,23,0.0738,0.0,0.0738,0.0738,0,0,short_horizon,not_available,offshore sea-state data unavailable,,low visibility
-Anzali,2026-12-24,24,0.0678,0.0,0.0678,0.0678,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-25,25,0.0748,0.0,0.0748,0.0748,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-26,26,0.0635,0.0,0.0635,0.0635,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-27,27,0.0751,0.0,0.0751,0.0751,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-28,28,0.0788,0.0,0.0788,0.0788,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-29,29,0.0695,0.0,0.0695,0.0695,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-30,30,0.0558,0.0,0.0558,0.0558,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Anzali,2026-12-31,31,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-01,1,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-02,2,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-03,3,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-04,4,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-05,5,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-06,6,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-07,7,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-08,8,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-09,9,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-10,10,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-11,11,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-12,12,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-13,13,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Anzali,2027-01-14,14,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Baku,2026-12-15,15,0.0831,0.0132,0.0885,0.0885,0,0,short_horizon,marine_forecast,wind-wave height,0.66,no major maritime risk driver
-Baku,2026-12-16,16,0.0629,0.0085,0.0665,0.0665,0,0,short_horizon,marine_forecast,swell height,0.42,no major maritime risk driver
-Baku,2026-12-17,17,0.2118,0.05,0.2295,0.2295,0,1,short_horizon,marine_forecast,wind-wave height,1.12,strong wind gusts
-Baku,2026-12-18,18,0.1147,0.05,0.1347,0.1347,0,1,short_horizon,marine_forecast,wind-wave height,1.12,strong wind gusts
-Baku,2026-12-19,19,0.0775,0.0125,0.0827,0.0827,0,0,short_horizon,marine_forecast,wind-wave height,0.64,no major maritime risk driver
-Baku,2026-12-20,20,0.109,0.0065,0.1116,0.1116,0,1,short_horizon,marine_forecast,wind-wave height,0.46,offshore sea-state adjustment raised the risk
-Baku,2026-12-21,21,0.0901,0.0082,0.0935,0.0935,0,0,short_horizon,marine_forecast,wind-wave height,0.56,no major maritime risk driver
-Baku,2026-12-22,22,0.0902,0.0799,0.1229,0.1229,0,1,short_horizon,wave_climatology,historical offshore wave exposure,0.97,offshore sea-state adjustment raised the risk
-Baku,2026-12-23,23,0.0989,0.0433,0.1164,0.1164,0,1,short_horizon,wave_climatology,historical offshore wave exposure,0.86,offshore sea-state adjustment raised the risk
-Baku,2026-12-24,24,0.08,0.0665,0.1075,0.1075,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.12,no major maritime risk driver
-Baku,2026-12-25,25,0.076,0.1618,0.1433,0.1433,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.48,offshore sea-state adjustment raised the risk
-Baku,2026-12-26,26,0.1024,0.1007,0.143,0.143,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.26,offshore sea-state adjustment raised the risk
-Baku,2026-12-27,27,0.0865,0.0319,0.0996,0.0996,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.89,no major maritime risk driver
-Baku,2026-12-28,28,0.0845,0.1186,0.1333,0.1333,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.19,offshore sea-state adjustment raised the risk
-Baku,2026-12-29,29,0.0728,0.0743,0.1038,0.1038,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.02,no major maritime risk driver
-Baku,2026-12-30,30,0.0641,0.0688,0.0931,0.0931,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.8,no major maritime risk driver
-Baku,2026-12-31,31,0.1111,0.1178,0.1582,0.1582,0,1,climatology,wave_climatology,historical offshore wave exposure,1.14,historical city/date risk pattern
-Baku,2027-01-01,1,0.0975,0.0799,0.1299,0.1299,0,1,climatology,wave_climatology,historical offshore wave exposure,1.02,historical city/date risk pattern
+Aktau,2027-01-15,15,0.0889,0.1228,0.1392,0.1392,0,1,climatology,wave_climatology,historical offshore wave exposure,1.27,historical city/date risk pattern
+Aktau,2027-01-16,16,0.0889,0.1074,0.1329,0.1329,0,1,climatology,wave_climatology,historical offshore wave exposure,1.15,historical city/date risk pattern
+Anzali,2026-12-17,17,0.1168,0.6208,0.3635,0.3635,0,1,short_horizon,marine_forecast,swell height,2.4,"swell height (2.40m wave estimate), heavy precipitation"
+Anzali,2026-12-18,18,0.0712,0.7025,0.3648,0.3648,0,1,short_horizon,marine_forecast,swell height,2.62,"swell height (2.62m wave estimate), heavy precipitation"
+Anzali,2026-12-19,19,0.0846,0.392,0.246,0.246,0,1,short_horizon,marine_forecast,swell height,1.48,swell height (1.48m wave estimate)
+Anzali,2026-12-20,20,0.1089,0.0073,0.1119,0.1119,0,1,short_horizon,marine_forecast,swell height,0.38,offshore sea-state adjustment raised the risk
+Anzali,2026-12-21,21,0.0793,0.0036,0.0808,0.0808,0,0,short_horizon,marine_forecast,swell height,0.2,no major maritime risk driver
+Anzali,2026-12-22,22,0.1165,0.0045,0.1183,0.1183,0,1,short_horizon,marine_forecast,swell height,0.28,heavy precipitation
+Anzali,2026-12-23,23,0.0524,0.0067,0.0552,0.0552,0,0,short_horizon,marine_forecast,swell height,0.38,no major maritime risk driver
+Anzali,2026-12-24,24,0.0773,0.0,0.0773,0.0773,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Anzali,2026-12-25,25,0.0691,0.0,0.0691,0.0691,0,0,short_horizon,not_available,offshore sea-state data unavailable,,low visibility
+Anzali,2026-12-26,26,0.0738,0.0,0.0738,0.0738,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Anzali,2026-12-27,27,0.0664,0.0,0.0664,0.0664,0,0,short_horizon,not_available,offshore sea-state data unavailable,,low visibility
+Anzali,2026-12-28,28,0.0725,0.0,0.0725,0.0725,0,0,short_horizon,not_available,offshore sea-state data unavailable,,low visibility
+Anzali,2026-12-29,29,0.1099,0.0,0.1099,0.1099,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Anzali,2026-12-30,30,0.2237,0.0,0.2237,0.2237,0,1,short_horizon,not_available,offshore sea-state data unavailable,,heavy precipitation
+Anzali,2026-12-31,31,0.1588,0.0,0.1588,0.1588,0,1,short_horizon,not_available,offshore sea-state data unavailable,,heavy precipitation
+Anzali,2027-01-01,1,0.1614,0.0,0.1614,0.1614,0,1,short_horizon,not_available,offshore sea-state data unavailable,,heavy precipitation
+Anzali,2027-01-02,2,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-03,3,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-04,4,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-05,5,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-06,6,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-07,7,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-08,8,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-09,9,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-10,10,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-11,11,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-12,12,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-13,13,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-14,14,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-15,15,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Anzali,2027-01-16,16,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Baku,2026-12-17,17,0.2227,0.0336,0.2345,0.2345,0,1,short_horizon,marine_forecast,wind-wave height,0.98,strong wind gusts
+Baku,2026-12-18,18,0.079,0.0317,0.0922,0.0922,0,0,short_horizon,marine_forecast,wind-wave height,0.96,strong wind gusts
+Baku,2026-12-19,19,0.0628,0.0073,0.0659,0.0659,0,0,short_horizon,marine_forecast,wind-wave height,0.46,no major maritime risk driver
+Baku,2026-12-20,20,0.0948,0.0043,0.0965,0.0965,0,0,short_horizon,marine_forecast,offshore wave height,0.3,no major maritime risk driver
+Baku,2026-12-21,21,0.0803,0.0033,0.0817,0.0817,0,0,short_horizon,marine_forecast,swell height,0.18,no major maritime risk driver
+Baku,2026-12-22,22,0.0757,0.0098,0.0798,0.0798,0,0,short_horizon,marine_forecast,wind-wave height,0.58,no major maritime risk driver
+Baku,2026-12-23,23,0.0603,0.008,0.0636,0.0636,0,0,short_horizon,marine_forecast,offshore wave height,0.56,no major maritime risk driver
+Baku,2026-12-24,24,0.0763,0.0665,0.104,0.104,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.12,no major maritime risk driver
+Baku,2026-12-25,25,0.0845,0.1618,0.1512,0.1512,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.48,offshore sea-state adjustment raised the risk
+Baku,2026-12-26,26,0.0676,0.1007,0.1098,0.1098,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.26,no major maritime risk driver
+Baku,2026-12-27,27,0.091,0.0319,0.1041,0.1041,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.89,no major maritime risk driver
+Baku,2026-12-28,28,0.0785,0.1186,0.1277,0.1277,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.19,offshore sea-state adjustment raised the risk
+Baku,2026-12-29,29,0.0745,0.0743,0.1055,0.1055,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.02,no major maritime risk driver
+Baku,2026-12-30,30,0.0684,0.0688,0.0972,0.0972,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.8,no major maritime risk driver
+Baku,2026-12-31,31,0.0628,0.1178,0.1124,0.1124,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.14,offshore sea-state adjustment raised the risk
+Baku,2027-01-01,1,0.0551,0.0799,0.089,0.089,0,0,short_horizon,wave_climatology,historical offshore wave exposure,1.02,no major maritime risk driver
 Baku,2027-01-02,2,0.1081,0.1572,0.1712,0.1712,0,1,climatology,wave_climatology,historical offshore wave exposure,1.33,historical city/date risk pattern
 Baku,2027-01-03,3,0.1303,0.103,0.1706,0.1706,0,1,climatology,wave_climatology,historical offshore wave exposure,1.19,historical city/date risk pattern
 Baku,2027-01-04,4,0.1242,0.1056,0.1659,0.1659,0,1,climatology,wave_climatology,historical offshore wave exposure,1.3,historical city/date risk pattern
@@ -92,24 +90,24 @@ Baku,2027-01-11,11,0.1556,0.0308,0.1673,0.1673,0,1,climatology,wave_climatology,
 Baku,2027-01-12,12,0.15,0.0524,0.17,0.17,0,1,climatology,wave_climatology,historical offshore wave exposure,1.07,historical city/date risk pattern
 Baku,2027-01-13,13,0.1667,0.2973,0.2782,0.2782,0,1,climatology,wave_climatology,historical offshore wave exposure,1.92,historical offshore wave exposure (1.92m wave estimate)
 Baku,2027-01-14,14,0.1667,0.1297,0.2153,0.2153,0,1,climatology,wave_climatology,historical offshore wave exposure,1.42,historical city/date risk pattern
-Makhachkala,2026-12-15,15,0.0948,0.0141,0.1005,0.1005,0,0,short_horizon,marine_forecast,offshore wave height,0.8,no major maritime risk driver
-Makhachkala,2026-12-16,16,0.1694,0.0226,0.1779,0.1779,0,1,short_horizon,marine_forecast,offshore wave height,1.0,model signal from recent weather trends
-Makhachkala,2026-12-17,17,0.0845,0.0863,0.1201,0.1201,0,1,short_horizon,marine_forecast,wind-wave height,1.38,strong wind gusts
-Makhachkala,2026-12-18,18,0.0527,0.0252,0.0634,0.0634,0,0,short_horizon,marine_forecast,wind-wave height,0.96,no major maritime risk driver
-Makhachkala,2026-12-19,19,0.0534,0.0137,0.0592,0.0592,0,0,short_horizon,marine_forecast,swell height,0.58,no major maritime risk driver
-Makhachkala,2026-12-20,20,0.0821,0.0433,0.1,0.1,0,0,short_horizon,marine_forecast,swell height,0.84,no major maritime risk driver
-Makhachkala,2026-12-21,21,0.0949,0.0433,0.1126,0.1126,0,1,short_horizon,marine_forecast,swell height,0.88,offshore sea-state adjustment raised the risk
-Makhachkala,2026-12-22,22,0.0612,0.0164,0.0682,0.0682,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.64,no major maritime risk driver
-Makhachkala,2026-12-23,23,0.0707,0.1109,0.1171,0.1171,0,1,short_horizon,wave_climatology,historical offshore wave exposure,1.13,low visibility
-Makhachkala,2026-12-24,24,0.0492,0.0215,0.0584,0.0584,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.78,no major maritime risk driver
-Makhachkala,2026-12-25,25,0.0532,0.0281,0.0652,0.0652,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.77,no major maritime risk driver
-Makhachkala,2026-12-26,26,0.0786,0.0126,0.0839,0.0839,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.59,no major maritime risk driver
-Makhachkala,2026-12-27,27,0.0723,0.0238,0.0822,0.0822,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.63,no major maritime risk driver
-Makhachkala,2026-12-28,28,0.0792,0.0144,0.0852,0.0852,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.68,no major maritime risk driver
-Makhachkala,2026-12-29,29,0.0653,0.0102,0.0696,0.0696,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.61,no major maritime risk driver
-Makhachkala,2026-12-30,30,0.0543,0.0213,0.0633,0.0633,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.73,no major maritime risk driver
-Makhachkala,2026-12-31,31,0.1025,0.009,0.1062,0.1062,0,0,climatology,wave_climatology,historical offshore wave exposure,0.51,historical city/date risk pattern
-Makhachkala,2027-01-01,1,0.1071,0.0069,0.1098,0.1098,0,0,climatology,wave_climatology,historical offshore wave exposure,0.42,historical city/date risk pattern
+Baku,2027-01-15,15,0.1667,0.0914,0.2009,0.2009,0,1,climatology,wave_climatology,historical offshore wave exposure,1.27,historical city/date risk pattern
+Baku,2027-01-16,16,0.1611,0.0208,0.169,0.169,0,1,climatology,wave_climatology,historical offshore wave exposure,0.74,historical city/date risk pattern
+Makhachkala,2026-12-17,17,0.1363,0.0776,0.1665,0.1665,0,1,short_horizon,marine_forecast,wind-wave height,1.32,model signal from recent weather trends
+Makhachkala,2026-12-18,18,0.0947,0.0283,0.1062,0.1062,0,0,short_horizon,marine_forecast,wind-wave height,0.98,no major maritime risk driver
+Makhachkala,2026-12-19,19,0.067,0.0067,0.0698,0.0698,0,0,short_horizon,marine_forecast,swell height,0.44,no major maritime risk driver
+Makhachkala,2026-12-20,20,0.0568,0.0037,0.0584,0.0584,0,0,short_horizon,marine_forecast,offshore wave height,0.24,no major maritime risk driver
+Makhachkala,2026-12-21,21,0.0767,0.0255,0.0873,0.0873,0,0,short_horizon,marine_forecast,swell height,0.74,no major maritime risk driver
+Makhachkala,2026-12-22,22,0.1068,0.3255,0.2376,0.2376,0,1,short_horizon,marine_forecast,wind-wave height,2.06,"wind-wave height (2.06m wave estimate), strong wind gusts"
+Makhachkala,2026-12-23,23,0.0945,0.4438,0.2753,0.2753,0,1,short_horizon,marine_forecast,wind-wave height,2.26,"wind-wave height (2.26m wave estimate), strong wind gusts"
+Makhachkala,2026-12-24,24,0.0708,0.0215,0.0798,0.0798,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.78,strong wind gusts
+Makhachkala,2026-12-25,25,0.0741,0.0281,0.0858,0.0858,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.77,no major maritime risk driver
+Makhachkala,2026-12-26,26,0.0623,0.0126,0.0676,0.0676,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.59,no major maritime risk driver
+Makhachkala,2026-12-27,27,0.0762,0.0238,0.0861,0.0861,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.63,low visibility
+Makhachkala,2026-12-28,28,0.082,0.0144,0.088,0.088,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.68,no major maritime risk driver
+Makhachkala,2026-12-29,29,0.082,0.0102,0.0862,0.0862,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.61,no major maritime risk driver
+Makhachkala,2026-12-30,30,0.0499,0.0213,0.059,0.059,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.73,no major maritime risk driver
+Makhachkala,2026-12-31,31,0.0474,0.009,0.0513,0.0513,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.51,no major maritime risk driver
+Makhachkala,2027-01-01,1,0.0792,0.0069,0.082,0.082,0,0,short_horizon,wave_climatology,historical offshore wave exposure,0.42,no major maritime risk driver
 Makhachkala,2027-01-02,2,0.1288,0.0111,0.1331,0.1331,0,1,climatology,wave_climatology,historical offshore wave exposure,0.55,historical city/date risk pattern
 Makhachkala,2027-01-03,3,0.1399,0.0221,0.1485,0.1485,0,1,climatology,wave_climatology,historical offshore wave exposure,0.76,historical city/date risk pattern
 Makhachkala,2027-01-04,4,0.1394,0.0737,0.1679,0.1679,0,1,climatology,wave_climatology,historical offshore wave exposure,1.05,historical city/date risk pattern
@@ -123,34 +121,36 @@ Makhachkala,2027-01-11,11,0.1556,0.0694,0.1819,0.1819,0,1,climatology,wave_clima
 Makhachkala,2027-01-12,12,0.1611,0.1366,0.2127,0.2127,0,1,climatology,wave_climatology,historical offshore wave exposure,1.26,historical city/date risk pattern
 Makhachkala,2027-01-13,13,0.15,0.0932,0.1856,0.1856,0,1,climatology,wave_climatology,historical offshore wave exposure,1.04,historical city/date risk pattern
 Makhachkala,2027-01-14,14,0.15,0.0498,0.169,0.169,0,1,climatology,wave_climatology,historical offshore wave exposure,0.93,historical city/date risk pattern
-Turkmenbashi,2026-12-15,15,0.056,0.0039,0.0576,0.0576,0,0,short_horizon,marine_forecast,swell height,0.22,no major maritime risk driver
-Turkmenbashi,2026-12-16,16,0.0695,0.004,0.0712,0.0712,0,0,short_horizon,marine_forecast,wind-wave height,0.26,no major maritime risk driver
-Turkmenbashi,2026-12-17,17,0.0534,0.0057,0.0558,0.0558,0,0,short_horizon,marine_forecast,offshore wave height,0.42,no major maritime risk driver
-Turkmenbashi,2026-12-18,18,0.0514,0.008,0.0548,0.0548,0,0,short_horizon,marine_forecast,offshore wave height,0.56,no major maritime risk driver
-Turkmenbashi,2026-12-19,19,0.0405,0.0055,0.0429,0.0429,0,0,short_horizon,marine_forecast,offshore wave height,0.4,no major maritime risk driver
-Turkmenbashi,2026-12-20,20,0.0804,0.0045,0.0823,0.0823,0,0,short_horizon,marine_forecast,wind-wave height,0.32,no major maritime risk driver
-Turkmenbashi,2026-12-21,21,0.0607,0.0045,0.0626,0.0626,0,0,short_horizon,marine_forecast,wind-wave height,0.32,no major maritime risk driver
-Turkmenbashi,2026-12-22,22,0.05,0.0,0.05,0.05,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-23,23,0.0717,0.0,0.0717,0.0717,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-24,24,0.0484,0.0,0.0484,0.0484,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-25,25,0.068,0.0,0.068,0.068,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-26,26,0.0784,0.0,0.0784,0.0784,0,0,short_horizon,not_available,offshore sea-state data unavailable,,low visibility
-Turkmenbashi,2026-12-27,27,0.0595,0.0,0.0595,0.0595,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-28,28,0.0756,0.0,0.0756,0.0756,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-29,29,0.0649,0.0,0.0649,0.0649,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-30,30,0.047,0.0,0.047,0.047,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
-Turkmenbashi,2026-12-31,31,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-01,1,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-02,2,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-03,3,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-04,4,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-05,5,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-06,6,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-07,7,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-08,8,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-09,9,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-10,10,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-11,11,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-12,12,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-13,13,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
-Turkmenbashi,2027-01-14,14,0.0807,0.0,0.0807,0.0807,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Makhachkala,2027-01-15,15,0.15,0.0382,0.1646,0.1646,0,1,climatology,wave_climatology,historical offshore wave exposure,0.88,historical city/date risk pattern
+Makhachkala,2027-01-16,16,0.1444,0.0212,0.1526,0.1526,0,1,climatology,wave_climatology,historical offshore wave exposure,0.78,historical city/date risk pattern
+Turkmenbashi,2026-12-17,17,0.0492,0.0066,0.052,0.052,0,0,short_horizon,marine_forecast,offshore wave height,0.48,no major maritime risk driver
+Turkmenbashi,2026-12-18,18,0.0507,0.0066,0.0535,0.0535,0,0,short_horizon,marine_forecast,offshore wave height,0.48,no major maritime risk driver
+Turkmenbashi,2026-12-19,19,0.0367,0.0043,0.0386,0.0386,0,0,short_horizon,marine_forecast,offshore wave height,0.3,no major maritime risk driver
+Turkmenbashi,2026-12-20,20,0.076,0.0043,0.0778,0.0778,0,0,short_horizon,marine_forecast,offshore wave height,0.3,no major maritime risk driver
+Turkmenbashi,2026-12-21,21,0.048,0.0039,0.0497,0.0497,0,0,short_horizon,marine_forecast,offshore wave height,0.26,no major maritime risk driver
+Turkmenbashi,2026-12-22,22,0.1044,0.0054,0.1066,0.1066,0,0,short_horizon,marine_forecast,wind-wave height,0.36,no major maritime risk driver
+Turkmenbashi,2026-12-23,23,0.046,0.0043,0.0479,0.0479,0,0,short_horizon,marine_forecast,offshore wave height,0.3,no major maritime risk driver
+Turkmenbashi,2026-12-24,24,0.0431,0.0,0.0431,0.0431,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-25,25,0.0498,0.0,0.0498,0.0498,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-26,26,0.0504,0.0,0.0504,0.0504,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-27,27,0.0449,0.0,0.0449,0.0449,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-28,28,0.0614,0.0,0.0614,0.0614,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-29,29,0.0794,0.0,0.0794,0.0794,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-30,30,0.0596,0.0,0.0596,0.0596,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2026-12-31,31,0.0668,0.0,0.0668,0.0668,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2027-01-01,1,0.0443,0.0,0.0443,0.0443,0,0,short_horizon,not_available,offshore sea-state data unavailable,,no major maritime risk driver
+Turkmenbashi,2027-01-02,2,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-03,3,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-04,4,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-05,5,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-06,6,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-07,7,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-08,8,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-09,9,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-10,10,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-11,11,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-12,12,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-13,13,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-14,14,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-15,15,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
+Turkmenbashi,2027-01-16,16,0.0808,0.0,0.0808,0.0808,0,0,climatology,not_available,offshore sea-state data unavailable,,historical city/date risk pattern
